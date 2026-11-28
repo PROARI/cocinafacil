@@ -2,12 +2,12 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Cocina Fácil y Deliciosa | 12 Recetarios Digitales en un Solo Lugar</title>
   <meta name="description" content="Descubre Cocina Fácil y Deliciosa: la colección completa con los 12 recetarios digitales más buscados, menús y listas de compras para toda la familia por solo $15 USD.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
@@ -53,14 +53,16 @@
             Olvídate de improvisar qué cocinar hoy. Llévate nuestros <strong>12 recetarios digitales</strong> con preparaciones fáciles, rápidas y deliciosas, además de menús organizados y listas de compras para toda la familia.
           </p>
 
-          <div class="price-banner" aria-label="Precio de lanzamiento">
+          <div class="price-banner" aria-label="Precio especial del paquete completo: 15 dólares">
             <div class="price-amount">
+              <span class="price-symbol" aria-hidden="true">$</span>
+              <span class="amount">15</span>
               <span class="currency">USD</span>
-              <span class="amount">$15</span>
             </div>
             <div class="price-meta">
+              <span class="price-kicker">Oferta Paquete Completo</span>
               <strong>Pago único por los 12 recetarios</strong>
-              <span>Descarga digital inmediata vía Hotmart · Sin suscripciones</span>
+              <span>Solo $1.25 por tomo · Descarga inmediata vía Hotmart</span>
             </div>
           </div>
 
@@ -95,6 +97,11 @@
 
         <figure class="hero-media">
           <div class="hero-frame">
+            <div class="hero-price-seal" aria-hidden="true">
+              <span class="seal-top">12 tomos</span>
+              <strong class="seal-price">$15</strong>
+              <span class="seal-bottom">USD</span>
+            </div>
             <img
               src="assets/portada-principal.jpg"
               alt="Paquete completo de 12 recetarios digitales Cocina Fácil y Deliciosa: recetas, menús y listas de compras para toda la familia"
@@ -438,12 +445,16 @@
 
           <aside class="offer-checkout" aria-label="Resumen de compra">
             <span class="checkout-badge">Acceso Digital Instantáneo</span>
-            <p class="checkout-label">Paquete Completo 12 en 1</p>
-            <div class="checkout-price">
-              <span class="checkout-currency">USD</span>
-              <span class="checkout-number">$15</span>
+            <p class="checkout-label">Paquete Completo · 12 Recetarios</p>
+            <div class="checkout-price-stage">
+              <div class="checkout-price" aria-label="15 dólares estadounidenses">
+                <span class="checkout-symbol" aria-hidden="true">$</span>
+                <span class="checkout-number">15</span>
+                <span class="checkout-currency">USD</span>
+              </div>
+              <p class="checkout-sub">Equivale a solo $1.25 por cada recetario</p>
             </div>
-            <p class="checkout-note">Pago único · Sin cargos mensuales</p>
+            <p class="checkout-note">Pago único · Sin cargos mensuales ni suscripciones</p>
 
             <a href="https://pay.hotmart.com/O108706799N" class="btn btn-primary btn-lg btn-block" target="_blank" rel="noopener noreferrer">
               Comprar y Descargar Ahora
@@ -529,6 +540,16 @@
       </div>
     </div>
   </footer>
+
+  <div class="mobile-sticky-bar" aria-label="Acceso rápido de compra">
+    <div class="mobile-sticky-price">
+      <span class="mobile-sticky-label">12 Recetarios</span>
+      <strong class="mobile-sticky-amount">$15 <span>USD</span></strong>
+    </div>
+    <a href="https://pay.hotmart.com/O108706799N" class="btn btn-primary btn-sm mobile-sticky-cta" target="_blank" rel="noopener noreferrer">
+      Descargar Ahora
+    </a>
+  </div>
 
   <dialog id="ebook-preview-dialog" closedby="any" aria-labelledby="dialog-title">
     <div class="dialog-shell">
